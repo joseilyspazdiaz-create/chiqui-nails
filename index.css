@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: #4a1c2a;
+    color: #fdf8fa;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.matte-rose-canvas {
+  background-color: #4a1c2a;
+  background-image:
+    radial-gradient(ellipse 85% 55% at 50% 0%, rgba(114, 46, 68, 0.55) 0%, rgba(74, 28, 42, 0) 70%),
+    radial-gradient(ellipse 70% 50% at 50% 100%, rgba(52, 16, 28, 0.75) 0%, rgba(74, 28, 42, 0) 75%);
+}
+
+.pastel-card-surface {
+  background-color: #fbeaf0;
+  background-image: linear-gradient(180deg, #fdf1f5 0%, #f8e1e9 100%);
+}
+
+.champagne-banner {
+  background-image: linear-gradient(135deg, #e7ca91 0%, #d4ae64 52%, #c29749 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
